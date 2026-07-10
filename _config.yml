@@ -1,0 +1,8 @@
+title: 나의 학습 일지
+description: 아이펠(AIFFEL) 과정을 기록하는 학생 일지 블로그
+theme: minima
+
+header_pages:
+  - about.md
+
+show_excerpts: true
